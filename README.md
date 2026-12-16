@@ -6,7 +6,7 @@
 > **End-to-end Power BI sales analytics model and interactive report tracking revenue, profit margins, regional performance, and product trends.**
 
 ## 🖼️ Project Preview
-![Interactive Sales Performance Dashboard Preview](project-preview.png)
+![Interactive Sales Performance Dashboard Preview](project-preview.jpg)
 
 ## 📌 Project Overview & Objective
 - **Problem Statement:** Static sales reports lacked drill-down flexibility across regions, time periods, and product categories.
